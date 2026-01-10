@@ -1,16 +1,48 @@
-## Hi there 👋
+Hey, I’m Arpan 👋
 
-<!--
-**arpanz/arpanz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build apps. Mostly mobile. Mostly things people actually use.
 
-Here are some ideas to get you started:
+Right now I work with Flutter and spend a lot of time thinking about
+performance, UX, and how features behave in the real world — not just in demos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I like shipping, breaking things, fixing them, and shipping again.
+
+---
+
+### What I’m into
+
+- 📱 Building Flutter apps end-to-end  
+- 🔐 Auth, storage, APIs, and app logic  
+- 🧩 Turning messy ideas into usable products  
+- ⚙️ Backend basics with Node.js / Express  
+- 💡 Utility apps that solve small but real problems
+
+I’ve shipped apps used by real users and I’m constantly iterating on them.
+
+---
+
+### Tech I use
+
+**Mobile**
+- Flutter / Dart
+- Material UI
+- Provider
+
+**Backend & Services**
+- Firebase (Auth, Firestore, Remote Config)
+- Supabase (Storage, DB)
+- Node.js + Express
+- REST APIs
+
+---
+
+### How I work
+
+- Keep things simple
+- Care about performance
+- Prefer shipping over overthinking
+- Learn by building, not reading docs forever
+
+---
+
+If you’re working on something interesting or practical, feel free to reach out.
