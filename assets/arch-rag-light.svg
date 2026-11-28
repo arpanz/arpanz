@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" role="img" aria-label="PolicyLens architecture: a React front end, a Node and Express API with JWT auth, and a FastAPI RAG engine that parses the PDF with PyMuPDF, chunks it, embeds with Jina v3, searches pgvector, reranks with BGE and streams an answer from Kimi. Supabase stores chunks, summaries, users and chat history.">
+<title>PolicyLens architecture: a React front end, a Node and Express API with JWT auth, and a FastAPI RAG engine that parses the PDF with PyMuPDF, chunks it, embeds with Jina v3, searches pgvector, reranks with BGE and streams an answer from Kimi. Supabase stores chunks, summaries, users and chat history.</title>
+<defs><pattern id="gm" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0 L0 0 0 12" fill="none" stroke="#e3ebf5" stroke-width=".7"/></pattern><pattern id="gM" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="url(#gm)"/><path d="M60 0 L0 0 0 60" fill="none" stroke="#cfdcee" stroke-width="1"/></pattern><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#1f6fd1" fill-opacity=".14"/><path d="M0 0 V6" stroke="#1f6fd1" stroke-width="2"/></pattern><marker id="hd" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#1f6fd1"/></marker><marker id="ha" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#e0571b"/></marker></defs>
+<style>
+
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#0f2a4d}
+.tt{font-size:14px;font-weight:700;letter-spacing:2px}
+.st{font-size:10.5px;letter-spacing:1.5px;fill:#4c6c93}
+.bt{font-weight:700}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.bs{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:12px;fill:#4c6c93}
+.ly{font-size:10px;letter-spacing:1.5px;fill:#1f6fd1}
+.al{font-size:10.5px;fill:#4c6c93}
+.pt{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:12.5px}
+
+.plot{stroke-dasharray:100;animation:plot 1.6s ease-out backwards}
+.fade{animation:fade .8s ease-out backwards}
+@keyframes plot{from{stroke-dashoffset:100}}
+@keyframes fade{from{opacity:0}}
+.model{transform-box:fill-box;transform-origin:50% 100%;animation:rise 1s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes rise{from{transform:scaleY(0)}}
+@keyframes p0{0%{transform:translate(0,0);opacity:0}8%{transform:translate(0,0);opacity:1}92.0%{transform:translate(58.0px,0.0px)}96%{opacity:1}100%{transform:translate(58.0px,0.0px);opacity:0}}
+@keyframes p1{0%{transform:translate(0,0);opacity:0}8%{transform:translate(0,0);opacity:1}92.0%{transform:translate(58.0px,0.0px)}96%{opacity:1}100%{transform:translate(58.0px,0.0px);opacity:0}}
+@keyframes p2{0%{transform:translate(0,0);opacity:0}8%{transform:translate(0,0);opacity:1}92.0%{transform:translate(16.4px,0.0px)}96%{opacity:1}100%{transform:translate(16.4px,0.0px);opacity:0}}
+@keyframes p3{0%{transform:translate(0,0);opacity:0}8%{transform:translate(0,0);opacity:1}92.0%{transform:translate(16.4px,0.0px)}96%{opacity:1}100%{transform:translate(16.4px,0.0px);opacity:0}}
+@keyframes p4{0%{transform:translate(0,0);opacity:0}8%{transform:translate(0,0);opacity:1}92.0%{transform:translate(16.4px,0.0px)}96%{opacity:1}100%{transform:translate(16.4px,0.0px);opacity:0}}
+@keyframes p5{0%{transform:translate(0,0);opacity:0}8%{transform:translate(0,0);opacity:1}92.0%{transform:translate(16.4px,0.0px)}96%{opacity:1}100%{transform:translate(16.4px,0.0px);opacity:0}}
+@keyframes p6{0%{transform:translate(0,0);opacity:0}8%{transform:translate(0,0);opacity:1}92.0%{transform:translate(16.4px,0.0px)}96%{opacity:1}100%{transform:translate(16.4px,0.0px);opacity:0}}
+@keyframes p7{0%{transform:translate(0,0);opacity:0}8%{transform:translate(0,0);opacity:1}92.0%{transform:translate(0.0px,22.0px)}96%{opacity:1}100%{transform:translate(0.0px,22.0px);opacity:0}}
+@keyframes p8{0%{transform:translate(0,0);opacity:0}8%{transform:translate(0,0);opacity:1}92.0%{transform:translate(0.0px,-22.0px)}96%{opacity:1}100%{transform:translate(0.0px,-22.0px);opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="839" height="289" rx="10" fill="#f5f8fc"/><rect x="1" y="1" width="838" height="288" rx="10" fill="url(#gM)"/><rect x=".5" y=".5" width="839" height="289" rx="10" fill="none" stroke="#8aa8cf"/><path d="M8 18 V8 H18" fill="none" stroke="#1f6fd1" stroke-opacity=".7" stroke-width="1.2"/><path d="M832 18 V8 H822" fill="none" stroke="#1f6fd1" stroke-opacity=".7" stroke-width="1.2"/><path d="M8 272 V282 H18" fill="none" stroke="#1f6fd1" stroke-opacity=".7" stroke-width="1.2"/><path d="M832 272 V282 H822" fill="none" stroke="#1f6fd1" stroke-opacity=".7" stroke-width="1.2"/><text x="22" y="32" class="tt">POLICYLENS: ASK A POLICY PDF ANYTHING</text><text x="818" y="32" class="st" text-anchor="end">REACT · NODE · FASTAPI · SHEET 04</text><path d="M22 42 H818" stroke="#8aa8cf" stroke-opacity=".6"/><rect x="20" y="58" width="200" height="58" rx="4" fill="#f5f8fc"/><rect x="20" y="58" width="200" height="58" rx="4" fill="#1f6fd1" fill-opacity="0.04"/><rect x="20" y="58" width="200" height="58" rx="4" fill="none" stroke="#1f6fd1" stroke-width="1.1" pathLength="100" class="plot" style="animation-delay:0.00s"/><g class="fade" style="animation-delay:0.50s"><text x="32" y="80" class="bt" style="font-size:12.5px">React 19 · Vite</text><text x="32" y="98" class="bs">Upload, summary, chat</text></g>
+<rect x="280" y="58" width="220" height="58" rx="4" fill="#f5f8fc"/><rect x="280" y="58" width="220" height="58" rx="4" fill="#1f6fd1" fill-opacity="0.04"/><rect x="280" y="58" width="220" height="58" rx="4" fill="none" stroke="#1f6fd1" stroke-width="1.1" pathLength="100" class="plot" style="animation-delay:0.10s"/><g class="fade" style="animation-delay:0.60s"><text x="292" y="80" class="bt" style="font-size:12.5px">Node · Express</text><text x="292" y="98" class="bs">JWT auth, proxies the engine</text></g>
+<rect x="560" y="58" width="260" height="58" rx="4" fill="#f5f8fc"/><rect x="560" y="58" width="260" height="58" rx="4" fill="#e0571b" fill-opacity="0.09"/><rect x="560" y="58" width="260" height="58" rx="4" fill="none" stroke="#e0571b" stroke-width="1.5" pathLength="100" class="plot" style="animation-delay:0.20s"/><g class="fade" style="animation-delay:0.70s"><text x="572" y="80" class="bt" style="font-size:12.5px">FastAPI RAG engine</text><text x="572" y="98" class="bs">Parses, retrieves, answers</text></g>
+<path d="M220.0 87.0 L278.0 87.0" fill="none" stroke="#1f6fd1" stroke-opacity=".75" stroke-width="1.2" marker-end="url(#hd)"/>
+<rect x="217.5" y="84.5" width="5" height="5" fill="#1f6fd1" style="opacity:0;animation:p0 1.6s ease-in-out 1.7s infinite"/>
+<path d="M500.0 87.0 L558.0 87.0" fill="none" stroke="#1f6fd1" stroke-opacity=".75" stroke-width="1.2" marker-end="url(#hd)"/>
+<rect x="497.5" y="84.5" width="5" height="5" fill="#1f6fd1" style="opacity:0;animation:p1 1.6s ease-in-out 2.3s infinite"/>
+<path d="M20 148 H820" stroke="#8aa8cf" stroke-dasharray="2 5"/>
+<path d="M690.0 116.0 L690.0 146.0" fill="none" stroke="#1f6fd1" stroke-opacity=".75" stroke-width="1.2"/>
+<rect x="20.0" y="160" width="118" height="48" rx="4" fill="#f5f8fc"/><rect x="20.0" y="160" width="118" height="48" rx="4" fill="none" stroke="#1f6fd1" stroke-width="1.1" pathLength="100" class="plot" style="animation-delay:0.40s"/><g class="fade" style="animation-delay:0.90s"><text x="79.0" y="181" class="bt" style="font-size:11.5px" text-anchor="middle">PyMuPDF parse</text><text x="79.0" y="197" class="bs" style="font-size:11.5px" text-anchor="middle">local, ~0.2 s</text></g>
+<rect x="156.4" y="160" width="118" height="48" rx="4" fill="#f5f8fc"/><rect x="156.4" y="160" width="118" height="48" rx="4" fill="none" stroke="#1f6fd1" stroke-width="1.1" pathLength="100" class="plot" style="animation-delay:0.50s"/><g class="fade" style="animation-delay:1.00s"><text x="215.4" y="181" class="bt" style="font-size:11.5px" text-anchor="middle">Chunk</text><text x="215.4" y="197" class="bs" style="font-size:11.5px" text-anchor="middle">clean, split</text></g>
+<path d="M138.0 184.0 L154.4 184.0" fill="none" stroke="#1f6fd1" stroke-opacity=".75" stroke-width="1.2" marker-end="url(#hd)"/>
+<rect x="135.5" y="181.5" width="5" height="5" fill="#1f6fd1" style="opacity:0;animation:p2 1.6s ease-in-out 3.2s infinite"/>
+<rect x="292.8" y="160" width="118" height="48" rx="4" fill="#f5f8fc"/><rect x="292.8" y="160" width="118" height="48" rx="4" fill="none" stroke="#1f6fd1" stroke-width="1.1" pathLength="100" class="plot" style="animation-delay:0.60s"/><g class="fade" style="animation-delay:1.10s"><text x="351.8" y="181" class="bt" style="font-size:11.5px" text-anchor="middle">Jina v3 embed</text><text x="351.8" y="197" class="bs" style="font-size:11.5px" text-anchor="middle">768-dim vectors</text></g>
+<path d="M274.4 184.0 L290.8 184.0" fill="none" stroke="#1f6fd1" stroke-opacity=".75" stroke-width="1.2" marker-end="url(#hd)"/>
+<rect x="271.9" y="181.5" width="5" height="5" fill="#1f6fd1" style="opacity:0;animation:p3 1.6s ease-in-out 3.6s infinite"/>
+<rect x="429.20000000000005" y="160" width="118" height="48" rx="4" fill="#f5f8fc"/><rect x="429.20000000000005" y="160" width="118" height="48" rx="4" fill="none" stroke="#1f6fd1" stroke-width="1.1" pathLength="100" class="plot" style="animation-delay:0.70s"/><g class="fade" style="animation-delay:1.20s"><text x="488.20000000000005" y="181" class="bt" style="font-size:11.5px" text-anchor="middle">Vector search</text><text x="488.20000000000005" y="197" class="bs" style="font-size:11.5px" text-anchor="middle">pgvector, cosine</text></g>
+<path d="M410.8 184.0 L427.2 184.0" fill="none" stroke="#1f6fd1" stroke-opacity=".75" stroke-width="1.2" marker-end="url(#hd)"/>
+<rect x="408.3" y="181.5" width="5" height="5" fill="#1f6fd1" style="opacity:0;animation:p4 1.6s ease-in-out 3.9s infinite"/>
+<rect x="565.6" y="160" width="118" height="48" rx="4" fill="#f5f8fc"/><rect x="565.6" y="160" width="118" height="48" rx="4" fill="none" stroke="#1f6fd1" stroke-width="1.1" pathLength="100" class="plot" style="animation-delay:0.80s"/><g class="fade" style="animation-delay:1.30s"><text x="624.6" y="181" class="bt" style="font-size:11.5px" text-anchor="middle">BGE rerank</text><text x="624.6" y="197" class="bs" style="font-size:11.5px" text-anchor="middle">cross-encoder</text></g>
+<path d="M547.2 184.0 L563.6 184.0" fill="none" stroke="#1f6fd1" stroke-opacity=".75" stroke-width="1.2" marker-end="url(#hd)"/>
+<rect x="544.7" y="181.5" width="5" height="5" fill="#1f6fd1" style="opacity:0;animation:p5 1.6s ease-in-out 4.3s infinite"/>
+<rect x="702.0" y="160" width="118" height="48" rx="4" fill="#f5f8fc"/><rect x="702.0" y="160" width="118" height="48" rx="4" fill="none" stroke="#1f6fd1" stroke-width="1.1" pathLength="100" class="plot" style="animation-delay:0.90s"/><g class="fade" style="animation-delay:1.40s"><text x="761.0" y="181" class="bt" style="font-size:11.5px" text-anchor="middle">Kimi answer</text><text x="761.0" y="197" class="bs" style="font-size:11.5px" text-anchor="middle">streamed to chat</text></g>
+<path d="M683.6 184.0 L700.0 184.0" fill="none" stroke="#1f6fd1" stroke-opacity=".75" stroke-width="1.2" marker-end="url(#hd)"/>
+<rect x="681.1" y="181.5" width="5" height="5" fill="#1f6fd1" style="opacity:0;animation:p6 1.6s ease-in-out 4.7s infinite"/>
+<rect x="20" y="232" width="800" height="40" rx="4" fill="#f5f8fc"/><rect x="20" y="232" width="800" height="40" rx="4" fill="#1f6fd1" fill-opacity="0.04"/><rect x="20" y="232" width="800" height="40" rx="4" fill="none" stroke="#1f6fd1" stroke-width="1.1" pathLength="100" class="plot" style="animation-delay:0.90s"/><g class="fade" style="animation-delay:1.40s"><text x="32" y="254" class="bt" style="font-size:12.5px">Supabase · Postgres + pgvector</text></g>
+<text x="806" y="257" class="al" text-anchor="end">chunks · summaries · policies · users · chat history</text>
+<path d="M480.2 208.0 L480.2 230.0" fill="none" stroke="#1f6fd1" stroke-opacity=".75" stroke-width="1.2" marker-end="url(#hd)"/>
+<rect x="477.7" y="205.5" width="5" height="5" fill="#1f6fd1" style="opacity:0;animation:p7 1.6s ease-in-out 3.7s infinite"/>
+<path d="M496.2 232.0 L496.2 210.0" fill="none" stroke="#1f6fd1" stroke-opacity=".75" stroke-width="1.2" marker-end="url(#hd)"/>
+<rect x="493.7" y="229.5" width="5" height="5" fill="#1f6fd1" style="opacity:0;animation:p8 1.6s ease-in-out 4.4s infinite"/>
+</svg>

@@ -1,0 +1,33 @@
+{
+ "languages": [
+  [
+   "Dart",
+   70.13
+  ],
+  [
+   "TypeScript",
+   9.97
+  ],
+  [
+   "Python",
+   5.8
+  ],
+  [
+   "Kotlin",
+   5.72
+  ],
+  [
+   "Rust",
+   4.51
+  ],
+  [
+   "JavaScript",
+   2.89
+  ],
+  [
+   "Swift",
+   0.93
+  ]
+ ],
+ "total": 2950
+}
