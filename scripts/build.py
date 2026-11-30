@@ -49,7 +49,7 @@ TIMELINE = [
     ("2020", ["Joined GitHub"]),
     ("2022", ["First repos:", "HTML and JavaScript"]),
     ("2025", ["Flutter. First apps", "with real users"]),
-    ("Early 2026", ["LivinLabs tools", "ship on Google Play"]),
+    ("Early 2026", ["First tools", "ship on Google Play"]),
     ("Sep 2026", ["Native macOS", "apps in Swift"]),
     ("Nov 2026", ["PDF reader on a Rust", "engine, PRs upstream"]),
 ]

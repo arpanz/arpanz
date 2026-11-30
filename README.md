@@ -20,11 +20,6 @@ I build Android apps from the UI down to the engine. Flutter or Jetpack Compose 
 <sub>Upstream fixes to hayro: <a href="https://github.com/LaurenzV/hayro/pull/1901">#1901</a> and <a href="https://github.com/LaurenzV/hayro/pull/1902">#1902</a> merged, <a href="https://github.com/LaurenzV/hayro/pull/1909">#1909</a> open.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/arch-csv-dark.svg">
-  <img src="assets/arch-csv-light.svg" width="100%" alt="CSVLab architecture: an import isolate streams the file into SQLite in 5,000-row transactions; a DB worker isolate serves paged, sorted and filtered queries; the UI isolate draws a virtualized grid and never blocks. Small files stay in memory, with a cut-off that scales with the phone's RAM.">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/arch-rag-dark.svg">
   <img src="assets/arch-rag-light.svg" width="100%" alt="PolicyLens architecture: React front end, Node and Express API with JWT auth, and a FastAPI RAG engine: PyMuPDF parsing, chunking, Jina v3 embeddings, pgvector search, BGE reranking and a streamed answer from Kimi, on Supabase.">
 </picture>
@@ -39,12 +34,8 @@ I build Android apps from the UI down to the engine. Flutter or Jetpack Compose 
 </picture>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.livinlabs.csvforge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-csv-dark.svg"><img src="assets/app-csv-light.svg" width="270" alt="CSVLab: streams huge files into SQLite on a background isolate. 10K+ installs."></picture></a>
-  <a href="https://play.google.com/store/apps/details?id=com.livinlabs.jsonforge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-json-dark.svg"><img src="assets/app-json-light.svg" width="270" alt="JSONLab: parses, validates and searches off the UI thread. 10K+ installs."></picture></a>
   <a href="https://play.google.com/store/apps/details?id=com.kampus.vibes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-kampusvibes-dark.svg"><img src="assets/app-kampusvibes-light.svg" width="270" alt="Kampus Vibes: campus app for KIIT, a full timetable from a roll number. 1K+ installs."></picture></a>
 </p>
-
-<p align="center"><a href="https://play.google.com/store/apps/developer?id=LivinLabs">All 8 apps on Google Play →</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
@@ -70,7 +61,7 @@ I build Android apps from the UI down to the engine. Flutter or Jetpack Compose 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" width="100%" alt="Share of code by language: Dart 70%, TypeScript 10%, Python 6%, Kotlin 6%, Rust 5%, JavaScript 3%, Swift 1%.">
+  <img src="assets/languages-light.svg" width="100%" alt="Share of code by language: Dart 68%, TypeScript 9%, Kotlin 7%, Python 6%, Rust 5%, JavaScript 3%, Swift 1%.">
 </picture>
 
 <sub>Share of code by size across my own repos, public and private. Notebooks, markup, generated platform code and vendored code are left out.</sub>
@@ -89,11 +80,7 @@ I build Android apps from the UI down to the engine. Flutter or Jetpack Compose 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img src="assets/timeline-light.svg" width="100%" alt="2020: joined GitHub. 2022: first repos in HTML and JavaScript. 2025: Flutter, first apps with real users. Early 2026: LivinLabs tools ship on Google Play. September 2026: native macOS apps in Swift. November 2026: PDF reader on a Rust engine, PRs upstream.">
+  <img src="assets/timeline-light.svg" width="100%" alt="2020: joined GitHub. 2022: first repos in HTML and JavaScript. 2025: Flutter, first apps with real users. Early 2026: first tools ship on Google Play. September 2026: native macOS apps in Swift. November 2026: PDF reader on a Rust engine, PRs upstream.">
 </picture>
-
-## Contact
-
-[connect.livinlabs@gmail.com](mailto:connect.livinlabs@gmail.com) · [LivinLabs on Google Play](https://play.google.com/store/apps/developer?id=LivinLabs)
 
 <sub>The images here are SVGs drawn by <a href="scripts/build.py">scripts/build.py</a>. A daily GitHub Action rebuilds the city.</sub>
